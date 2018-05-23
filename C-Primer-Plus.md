@@ -61,4 +61,23 @@ return和exit()的另一个区别是，即使在其他函数中(除main()以外)
 ***
 如果磁盘已满、移动硬盘被移除或出现I/O错误，都会导致调用fclose()函数失败。  
 文件I/O函数第一个参数必须是一个文件指针。  
-字符串的大小指该字符串占用多少空间，字符串的长度指该字符串的字符个数。  
+字符串的大小指该字符串占用多少空间，字符串的长度指该字符串的字符个数。 
+***
+ 
+```
+#include <stdio.h>
+#define STLEN 10
+int main(void)
+{
+    char words[STLEN];
+    
+    puts("Enter strings (empty line to quit):");
+    while (fgets(words, STLEN, stdin) != NULL && words[0] != '\n')
+        fputs(words, stdout);
+    puts("Done.");
+    
+    return 0;
+}
+```
+fgets函数可以不断读入，用新的字符来填充words数组，为什么不会溢出，数组长度不够？？？？？？
+***
