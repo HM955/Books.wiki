@@ -110,6 +110,21 @@ STRING name, sign;
 char * name, sign;
 ```
 ***
+
 ```
 int (* uof[3])[4];//声明一个内含3个指针元素的数组，其中每个指针都指向一个内含4个int类型元素的数组
 ```
+***
+
+```
+void ToUpper( char *); 
+void ToLower( char *); 
+void (*pf)( char *); 
+char mis[] = "Nina Metier"; 
+pf = ToUpper; 
+(*pf)(mis); // 把ToUpper作用于（语法1） 
+pf = ToLower; 
+pf(mis); // 把ToLower作用于（语法2）
+
+```
+上面是两种操蛋的函数指针访问函数。很操蛋的语法
