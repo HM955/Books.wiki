@@ -97,3 +97,15 @@ fseek()的第一个参数是FILE指针，指向待查找的文件，fopen()应�
 `fread(&library[count], size, 1, pbooks) == 1)`  
 将pbooks文件中的结构读到&library[count]的结构数组中
 
+***
+```
+typedef char * STRING;
+STRING name, sign;
+相当于
+char * name, * sign;
+
+#define STRING char *;
+STRING name, sign;
+相当于
+char * name, sign;
+```
