@@ -133,4 +133,22 @@ b ^ 0 = b
 b ^ 1 改变了b的值  
 右移运算符对于无符号类型，用0填充空出的位置；对于有符号类型，其结果取决于机器。  
 number << n number乘以2的n次幂  
-number >> n 如果number为非负，则用number除以2的n次幂
+number >> n 如果number为非负，则用number除以2的n次幂  
+***
+
+联合初始化的规则：  
+1. 把一个联合初始化为同样类型的另一个联合  
+2. 可以初始化联合的第一个元素  
+3. 按照c99标准，可以使用一个指定初始化项目  
+```
+union hold {
+    int digit;
+    double bigfl;
+    char letter;
+};
+union hold valA;
+valA.letter = 'R';
+union hold valB = valA;    //把一个联合初始化为另一个联合
+union hold valC = {88};    //初始化联合的第一个元素
+union hold valD = {.bigfl = 118.2};    //指定初始化项目
+```
