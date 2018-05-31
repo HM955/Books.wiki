@@ -152,3 +152,6 @@ union hold valB = valA;    //把一个联合初始化为另一个联合
 union hold valC = {88};    //初始化联合的第一个元素
 union hold valD = {.bigfl = 118.2};    //指定初始化项目
 ```
+***
+
+`++i * ++i`在C标准中，对该表达式求值的这种情况称为未定义行为。  
