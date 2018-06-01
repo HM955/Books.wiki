@@ -155,3 +155,10 @@ union hold valD = {.bigfl = 118.2};    //指定初始化项目
 ***
 
 `++i * ++i`在C标准中，对该表达式求值的这种情况称为未定义行为。  
+
+***
+```
+#include <stdio.h>    查找系统目录
+#include "hot.h"      查找当前工作目录
+#include "/usr/biff/p.h"  查找/usr/biff目录
+```
