@@ -162,3 +162,6 @@ union hold valD = {.bigfl = 118.2};    //指定初始化项目
 #include "hot.h"      查找当前工作目录
 #include "/usr/biff/p.h"  查找/usr/biff目录
 ```
+***
+
+函数作为参数时即是指向该函数的指针。
